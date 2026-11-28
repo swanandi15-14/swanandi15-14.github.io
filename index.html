@@ -23,4 +23,126 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-off
 .side h1{font-family:var(--head);font-size:2rem;line-height:1.15;color:#fff}
 .side .role{margin-top:.5rem;color:#B9C4EE}
 .side nav{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.4rem .9rem}
-.side nav
+.side nav a{color:var(--panel-ink);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
+.side nav a:hover{border-color:#5FD0D2}
+main{padding:1.5rem}
+section{padding:2rem 0;border-bottom:1px solid var(--line);max-width:46rem}
+section:last-child{border-bottom:0}
+h2{font-family:var(--head);font-size:1.6rem;margin-bottom:1rem}
+p+p{margin-top:.8rem}
+.muted{color:var(--muted)}
+
+.tl{list-style:none;border-left:3px solid var(--accent);padding-left:1.2rem}
+.tl li{margin-bottom:1.2rem}
+.tl h3{font-family:var(--head);font-size:1.1rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;list-style:none}
+.chips li{background:var(--chip);color:#0A5E60;padding:.3rem .8rem;border-radius:999px;font-weight:600;font-size:.95rem}
+.soft{margin-top:1.2rem}
+.proj{border:1px solid var(--line);border-left:5px solid var(--accent);background:#fff;padding:1.1rem 1.2rem}
+.proj h3{font-family:var(--head)}
+.proj ul{margin:.6rem 0 0 1.2rem}
+.contact a{display:block;margin:.3rem 0;font-weight:600}
+footer{padding:1.5rem;color:var(--muted);font-size:.9rem}
+
+@media(min-width:900px){
+  body{display:grid;grid-template-columns:320px 1fr}
+  .side{position:sticky;top:0;height:100vh;padding:3rem 2rem;display:flex;flex-direction:column}
+  .side nav{flex-direction:column;gap:.5rem}
+  main{padding:2rem 4rem}
+  footer{grid-column:2;padding:1.5rem 4rem}
+}
+</style>
+</head>
+<body>
+
+<header class="side">
+  <h1>Swanandi Madhukar Ghuge</h1>
+  <p class="role">S.Y. B.Tech Computer Science &amp; Engineering<br>Pune, Maharashtra</p>
+  <nav aria-label="Sections">
+    <a href="#about">About me</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#achievements">Certifications</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <section id="about">
+    <h2>About me</h2>
+    <p>I am a second-year Computer Science and Engineering student in Pune. I enjoy building websites and solving problems in C and C++, and I like working in teams where I can lead and learn from others.</p>
+    <p>I am looking for internships where I can build real web projects and grow my skills in software development.</p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <ul class="tl">
+      <li>
+        <h3>B.Tech in Computer Science &amp; Engineering (S.Y.)</h3>
+        <p>Zeal College of Engineering and Research, Narhe, Pune</p>
+        <p class="muted">Currently studying | Savitribai Phule Pune University</p>
+      </li>
+      <li>
+        <h3>HSC (12th)</h3>
+        <p class="muted">Add your college name, year and percentage here</p>
+      </li>
+      <li>
+        <h3>SSC (10th)</h3>
+        <p class="muted">Add your school name, year and percentage here</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <p class="muted">Technical</p>
+    <ul class="chips">
+      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>C++</li><li>C</li>
+    </ul>
+    <p class="muted soft">Personal</p>
+    <ul class="chips">
+      <li>Leadership</li><li>Teamwork</li>
+    </ul>
+  </section>
+
+  <section id="projects">
+    <h2>Projects and internships</h2>
+    <div class="proj">
+      <h3>Career Boost AI</h3>
+      <p>A web platform that helps students with career guidance, aptitude and coding practice, and company matching, with an AI chatbot for questions.</p>
+      <ul>
+        <li>Built with HTML, CSS, JavaScript, PHP and MySQL</li>
+        <li>Includes signup, student profile, career roadmap and dashboard</li>
+      </ul>
+      <p class="soft"><a href="https://github.com/ashwinisalil/Career-boost-Ai" target="_blank" rel="noopener">View the code on GitHub</a></p>
+    </div>
+    <p class="muted soft">Internships: none yet. Add one here when you complete it.</p>
+  </section>
+
+  <section id="achievements">
+    <h2>Certifications and achievements</h2>
+    <ul class="tl">
+      <li>
+        <h3>BE10X certification</h3>
+        <p class="muted">Completed the BE10X course</p>
+      </li>
+      <li>
+        <h3>E-Cell workshop</h3>
+        <p class="muted">Attended the Entrepreneurship Cell workshop</p>
+      </li>
+    </ul>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Pune, Maharashtra, India</p>
+    <a href="https://www.linkedin.com/in/swanandi-ghuge-1065883a2" target="_blank" rel="noopener">LinkedIn: swanandi-ghuge-1065883a2</a>
+    <a href="https://github.com/swanandi15-14" target="_blank" rel="noopener">GitHub: swanandi15-14</a>
+    <a href="mailto:swanandighuge5@gmail.com">Email: swanandighuge5@gmail.com</a>
+  </section>
+</main>
+
+<footer>&copy; 2026 Swanandi Madhukar Ghuge</footer>
+</body>
+</html>
