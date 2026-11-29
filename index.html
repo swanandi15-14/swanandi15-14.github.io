@@ -4,23 +4,21 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Swanandi Ghuge | Portfolio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#F4F6FB; --panel:#1E2A5A; --panel-ink:#E8ECFA; --ink:#1B2340; --muted:#566086;
   --accent:#0E8C8F; --line:#D5DBEC; --chip:#E3F3F3;
-  --head:"Bricolage Grotesque","Trebuchet MS",sans-serif;
-  --body:"Source Sans 3","Segoe UI",Arial,sans-serif;
+  --head:"Trebuchet MS","Segoe UI",Arial,sans-serif;
+  --body:"Segoe UI",Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:var(--body);background:var(--bg);color:var(--ink);line-height:1.6;font-size:17px}
 a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-
+.layout{display:block}
 .side{background:var(--panel);color:var(--panel-ink);padding:2rem 1.5rem}
-.side h1{font-family:var(--head);font-size:2rem;line-height:1.15;color:#fff}
+.photo{width:130px;height:130px;border-radius:50%;object-fit:cover;border:4px solid #5FD0D2;display:block;margin-bottom:1rem}
+.side h1{font-family:var(--head);font-size:1.9rem;line-height:1.15;color:#fff}
 .side .role{margin-top:.5rem;color:#B9C4EE}
 .side nav{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.4rem .9rem}
 .side nav a{color:var(--panel-ink);text-decoration:none;padding:.2rem 0;border-bottom:2px solid transparent}
@@ -31,7 +29,6 @@ section:last-child{border-bottom:0}
 h2{font-family:var(--head);font-size:1.6rem;margin-bottom:1rem}
 p+p{margin-top:.8rem}
 .muted{color:var(--muted)}
-
 .tl{list-style:none;border-left:3px solid var(--accent);padding-left:1.2rem}
 .tl li{margin-bottom:1.2rem}
 .tl h3{font-family:var(--head);font-size:1.1rem}
@@ -43,21 +40,23 @@ p+p{margin-top:.8rem}
 .proj ul{margin:.6rem 0 0 1.2rem}
 .contact a{display:block;margin:.3rem 0;font-weight:600}
 footer{padding:1.5rem;color:var(--muted);font-size:.9rem}
-
 @media(min-width:900px){
-  body{display:grid;grid-template-columns:320px 1fr}
-  .side{position:sticky;top:0;height:100vh;padding:3rem 2rem;display:flex;flex-direction:column}
+  .layout{display:flex;align-items:flex-start}
+  .side{position:sticky;top:0;height:100vh;width:320px;flex:none;padding:3rem 2rem}
   .side nav{flex-direction:column;gap:.5rem}
+  .right{flex:1;min-width:0}
   main{padding:2rem 4rem}
-  footer{grid-column:2;padding:1.5rem 4rem}
+  footer{padding:1.5rem 4rem}
 }
 </style>
 </head>
 <body>
+<div class="layout">
 
 <header class="side">
+  <img class="photo" src="photo.jpg" alt="Photo of Swanandi Ghuge">
   <h1>Swanandi Madhukar Ghuge</h1>
-  <p class="role">S.Y. B.Tech Computer Science &amp; Engineering<br>Pune, Maharashtra</p>
+  <p class="role">S.Y. B.Tech Computer Engineering<br>Zeal College of Engineering and Research, Pune</p>
   <nav aria-label="Sections">
     <a href="#about">About me</a>
     <a href="#education">Education</a>
@@ -68,41 +67,48 @@ footer{padding:1.5rem;color:var(--muted);font-size:.9rem}
   </nav>
 </header>
 
+<div class="right">
 <main>
   <section id="about">
     <h2>About me</h2>
-    <p>I am a second-year Computer Science and Engineering student in Pune. I enjoy building websites and solving problems in C and C++, and I like working in teams where I can lead and learn from others.</p>
-    <p>I am looking for internships where I can build real web projects and grow my skills in software development.</p>
+    <p>I am a self-motivated second-year B.Tech Computer Engineering student seeking opportunities to learn and grow by working in a challenging environment, solving real-world problems, and applying my technical knowledge for the growth.</p>
+    <p class="muted">Interests: solving algorithmic problems, reading books, dance and singing. Languages: English, Hindi, Marathi.</p>
   </section>
 
   <section id="education">
     <h2>Education</h2>
     <ul class="tl">
       <li>
-        <h3>B.Tech in Computer Science &amp; Engineering (S.Y.)</h3>
+        <h3>B.Tech in Computer Engineering (S.Y.)</h3>
         <p>Zeal College of Engineering and Research, Narhe, Pune</p>
-        <p class="muted">Currently studying | Savitribai Phule Pune University</p>
+        <p class="muted">2025 - 2029</p>
       </li>
       <li>
-        <h3>HSC (12th)</h3>
-        <p class="muted">Add your college name, year and percentage here</p>
+        <h3>HSC (Science)</h3>
+        <p>L.T. Vijay Makhamale Junior College, Malkapur Pangara</p>
+        <p class="muted">2024 - 2025 | 82.67%</p>
       </li>
       <li>
-        <h3>SSC (10th)</h3>
-        <p class="muted">Add your school name, year and percentage here</p>
+        <h3>SSC</h3>
+        <p>Deulgaon Raja High School, Deulgaon Raja</p>
+        <p class="muted">2022 - 2023 | 79.40%</p>
       </li>
     </ul>
   </section>
 
   <section id="skills">
     <h2>Skills</h2>
-    <p class="muted">Technical</p>
+    <p class="muted">Programming and web</p>
     <ul class="chips">
-      <li>HTML</li><li>CSS</li><li>JavaScript</li><li>C++</li><li>C</li>
+      <li>C</li><li>C++</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+    </ul>
+    <p class="muted soft">Tools</p>
+    <ul class="chips">
+      <li>MS Word</li><li>MS PowerPoint</li>
     </ul>
     <p class="muted soft">Personal</p>
     <ul class="chips">
-      <li>Leadership</li><li>Teamwork</li>
+      <li>Leadership</li><li>Teamwork</li><li>Problem solving</li>
     </ul>
   </section>
 
@@ -117,7 +123,7 @@ footer{padding:1.5rem;color:var(--muted);font-size:.9rem}
       </ul>
       <p class="soft"><a href="https://github.com/ashwinisalil/Career-boost-Ai" target="_blank" rel="noopener">View the code on GitHub</a></p>
     </div>
-    <p class="muted soft">Internships: none yet. Add one here when you complete it.</p>
+    <p class="muted soft">Internships: none yet.</p>
   </section>
 
   <section id="achievements">
@@ -137,12 +143,14 @@ footer{padding:1.5rem;color:var(--muted);font-size:.9rem}
   <section id="contact" class="contact">
     <h2>Contact</h2>
     <p>Pune, Maharashtra, India</p>
+    <a href="mailto:swanandighuge5@gmail.com">Email: swanandighuge5@gmail.com</a>
     <a href="https://www.linkedin.com/in/swanandi-ghuge-1065883a2" target="_blank" rel="noopener">LinkedIn: swanandi-ghuge-1065883a2</a>
     <a href="https://github.com/swanandi15-14" target="_blank" rel="noopener">GitHub: swanandi15-14</a>
-    <a href="mailto:swanandighuge5@gmail.com">Email: swanandighuge5@gmail.com</a>
   </section>
 </main>
-
 <footer>&copy; 2026 Swanandi Madhukar Ghuge</footer>
+</div>
+
+</div>
 </body>
 </html>
